@@ -13,14 +13,46 @@ A modern Flutter news application with bookmark functionality, built using clean
 - **💾 Local Storage** - SQLite database for bookmarks
 - **🎨 Enhanced Cards** - Attractive news cards with real-time bookmark feedback
 
-## 📱 Screenshots
+## 📱 Project Assets
 
+### News Images
+
+<div align="center">
+  <img src="assets/news1.jpg" alt="News Image 1" width="200"/>
+  <img src="assets/news2.jpg" alt="News Image 2" width="200"/>
+  <img src="assets/news3.jpg" alt="News Image 3" width="200"/>
+  <img src="assets/news4.jpg" alt="News Image 4" width="200"/>
+</div>
+
+### App Screenshots
+
+> **Note**: App screenshots will be added here once the app is running. Follow the instructions below to add your own screenshots.
+
+#### How to Add Screenshots
+
+1. **Run the app** on your device/emulator
+2. **Take screenshots** of each screen:
+   - Login screen with form
+   - Home screen with news feed
+   - Bookmark screen with saved articles
+   - Individual news card component
+3. **Save images** to `assets/screenshots/` folder
+4. **Update this section** with actual image references
+
+#### Screenshot Requirements
+
+- **Resolution**: 1080x1920 (9:16 aspect ratio)
+- **Format**: PNG
+- **Naming**: Use descriptive names (login_screen.png, home_screen.png, etc.)
+
+<!-- App Screenshots will be added here:
 <div align="center">
   <img src="assets/screenshots/login_screen.png" alt="Login Screen" width="200"/>
   <img src="assets/screenshots/home_screen.png" alt="Home Screen" width="200"/>
   <img src="assets/screenshots/bookmark_screen.png" alt="Bookmark Screen" width="200"/>
   <img src="assets/screenshots/news_card.png" alt="News Card" width="200"/>
 </div>
+-->
 
 ## 🏗️ Architecture
 
